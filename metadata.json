@@ -1,0 +1,6 @@
+{
+  "name": "Drop the Bridge",
+  "description": "Satisfying ASMR 2D ball-drop physics game with 5 zig-zag ramps, 500 breakable neon slats, momentum chains, and procedural audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

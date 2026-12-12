@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Drop the Bridge</string>
+    <string name="game_title">DROP THE BRIDGE!</string>
+    <string name="slats_counter_format">SLATS SMASHED: %1$d / %2$d</string>
+    <string name="bridge_status_format">LVL %1$d · %2$s  •  B%3$d/%4$d (%5$.1f×)</string>
+    <string name="level_chip_format">LVL %1$d</string>
+    <string name="select_level_title">SELECT LEVEL</string>
+    <string name="select_level_subtitle">Each level escalates bridge armor, slope, and layout</string>
+    <string name="level_card_specs_format">%1$d BRIDGES  •  %2$d SLATS  •  UP TO %3$.1f×</string>
+    <string name="action_drop_ball">Drop Ball</string>
+    <string name="action_auto_wave">Auto Wave</string>
+    <string name="action_auto_wave_on">Auto Wave: ON</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_next_level">NEXT LEVEL</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="win_banner_title">IN THE JAR!</string>
+    <string name="win_level_cleared_format">LEVEL %1$d · %2$d SLATS SHATTERED</string>
+    <string name="tap_hint">TAP ANYWHERE TO DROP</string>
+    <string name="cd_game_canvas">Drop the Bridge physics playfield. Tap anywhere to drop a glowing ball.</string>
+    <string name="cd_level_selector">Open level selector</string>
+    <string name="cd_level_completed">Level completed</string>
+    <string name="cd_sound_on">Mute procedural sound effects</string>
+    <string name="cd_sound_off">Unmute procedural sound effects</string>
+    <string name="cd_drop_ball">Drop a new glowing ball</string>
+    <string name="cd_auto_wave">Toggle Auto Wave Mode</string>
+    <string name="cd_reset">Reset current level</string>
+</resources>
